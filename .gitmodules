@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "OmicsBraid"]
 	path = OmicsBraid
-	url = https://github.com/microbes-potential/omicsbraid
+	url = https://github.com/cran/OmicsBraid
